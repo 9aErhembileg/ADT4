@@ -64,10 +64,10 @@ def ShowQueue():
     if IsEmpty():
         return ""
     count = HeadPointer
-    for I in range(NumberItems):  
-        items = items + " " + str(Queue[I])
+    for I in range(NumberItems):
+        items = items + str(Queue[I]) + " "
         count = count + 1
-        if count == 4:
+        if count == 5:
             count = 0
     return items
 
