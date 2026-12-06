@@ -67,7 +67,7 @@ def ShowQueue():
     for I in range(NumberItems):  
         items = items + " " + str(Queue[I])
         count = count + 1
-        if count == 5:
+        if count == 4:
             count = 0
     return items
 
