@@ -69,7 +69,7 @@ def ShowQueue():
         count = count + 1
         if count == 5:
             count = 0
-    return items - " "
+    return items.strip()
 
 #5
 def Playlist(Songs, Plays):
