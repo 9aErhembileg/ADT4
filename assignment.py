@@ -6,15 +6,15 @@ HeadPointer = -1
 TailPointer = -1
 NumberItems = 0
 for x in range(5):
-    	Queue.append(-1)
+    Queue.append(-1)
 
 #1
 def IsEmpty():
-    	return NumberItems == 0
+    return NumberItems == 0
 
 
 def IsFull():
-    	return NumberItems == 5
+    return NumberItems == 5
 
 #2
 def Enqueue(Data):
@@ -49,9 +49,9 @@ def Dequeue():
 
 #4
 def Peek():
-    	if IsEmpty():
-        	return -1
-    	return Queue[HeadPointer]
+    if IsEmpty():
+        return -1
+    return Queue[HeadPointer]
 
 def ShowQueue():
 	items = ""
@@ -67,17 +67,17 @@ def ShowQueue():
 
 #5
 def Playlist(Songs, Plays):
-    	global Queue, HeadPointer, TailPointer, NumberItems
-    	Queue = [-1] * SIZE
-    	HeadPointer = -1
-    	TailPointer = -1
-    	NumberItems = 0
+    global Queue, HeadPointer, TailPointer, NumberItems
+    Queue = [-1] * SIZE
+    HeadPointer = -1
+    TailPointer = -1
+    NumberItems = 0
 	for I in range(len(Songs)):
         	Enqueue(Songs[I])
 	played = []
-    	for _ in range(Plays):
+    	for I in range(Plays):
         	song = Dequeue()
         	if song != -1:
             		played.append(song)
-        		Enqueue(song)
+        			Enqueue(song)
     	return played
